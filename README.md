@@ -12,6 +12,10 @@ Live earthquake data from around the world, explained in plain language.
 ![USGS](https://img.shields.io/badge/Data-USGS-2E7D32?style=for-the-badge)
 ![No API key](https://img.shields.io/badge/API_key-not_needed-555?style=for-the-badge)
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://quakewatch-azue.streamlit.app)
+
+**👉 [Try it live: quakewatch-azue.streamlit.app](https://quakewatch-azue.streamlit.app)**
+
 <img src="screenshots/results.jpg" alt="QuakeWatch results" width="85%">
 
 </div>
@@ -72,6 +76,10 @@ Both are **free** and need **no API key**.
 ---
 
 ## 🚀 Run it
+
+**Online:** just open **[quakewatch-azue.streamlit.app](https://quakewatch-azue.streamlit.app)** — nothing to install.
+
+**Locally:**
 
 ```bash
 git clone https://github.com/PieroEB/quakewatch.git
